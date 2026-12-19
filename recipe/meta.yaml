@@ -3,7 +3,7 @@
 
 package:
   name: r-ggeffects
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5d0b4e6c77203c35c6ae742cfd745f7721529dc9aa6d3ade35c11b4dd9388f48
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
